@@ -22,8 +22,8 @@ const CONFIG = {
   ],
   // Put pictures in /images, then set the path or a URL. [photo, caption]
   photos: [
-    ["images/1.jpg", "[CAPTION 1]"], ["images/2.jpg", "[CAPTION 2]"],
-    ["images/3.jpg", "[CAPTION 3]"], ["images/4.jpg", "[CAPTION 4]"]
+    ["images/1.jpg", "the closest we've ever been to each other for now😂"], ["images/2.jpg", "that's my little cutie patootie 🥺🥺🥺"],
+    ["images/3.jpg", "and that's my young star awwww 🥺"], ["images/4.jpg", "a reminder that im taller than you 😝"]
   ],
   openWhen: [
     ["you miss me", "[just know that even if I'm not present at the moment, that you do not leave my mind not even for a second and also know that I'll always be back. I promise."],
