@@ -3,7 +3,7 @@ const CONFIG = {
   herName: "My little star",
   title: "A little world made just for you",
   music: "audio/music2.mp3",
-  letter: "Baby, whenever you have a doubt about what you can and can't do.just know that you got it, you can do everything and I'll never NEVER leave my baby alone not for a single second and you'll always have me by your side supporting you and giving all the love you could possibly dream of. I love you roro ❣️ ",
+  letter: "today's the most special day of the year, the day you, my angel, blessed the whole gulf of aden with your existence. I made this little gift for you open whenever you want honey, that's not your worth at all, you're worth more than the whole universe, also don't forget that you are still and always gonna be my little baby 🍼🐥",
   signature: "your daddy 💗🫦😂",
   // Examples: change any that aren't true of her. [card title, message]
   reasons: [
@@ -17,7 +17,7 @@ const CONFIG = {
     ["Your voice", "now that's a WHOLE other story. your voice is just so perfect like the way you talk is just so cute I wanna munch your cheeks and ughhh your so irresistible omg."],
     ["Your patience", "You don't get mad or get upset with me when I'm at my lowest, actually you stay by my side and support me with all you can. and that what makes me still move forward till now."],
     ["Your eyes", "now hold on a second, that's a whole other level of beauty. your eyes are like a poem that never ends and the more you read into it the more it's eloquence and fluency of speech attract you more."],
-    ["How I feel", "With you, the world feels lighter, and everything suddenly becomes more vivid that it ever been."],
+    ["How I feel", "having you makes me feel acknowledged and loved more than I ever thought I'd be."],
     ["Simply you", "your mere existence makes the world a whole lot better place and you are just the most angelic creature to ever be"]
   ],
   // Put pictures in /images, then set the path or a URL. [photo, caption]
@@ -26,10 +26,10 @@ const CONFIG = {
     ["images/3.jpg", "and that's my young star awwww 🥺"], ["images/4.jpg", "a reminder that im taller than you 😝"]
   ],
   openWhen: [
-    ["you miss me", "[just know that even if I'm not present at the moment, that you do not leave my mind not even for a second and also know that I'll always be back. I promise."],
+    ["you miss me", "just know that even if I'm not present at the moment, that you do not leave my mind not even for a second and also know that I'll always be back. I promise."],
     ["you're sad", "who in the hell got the courage to upset my little angel 🥺. I'm sorry honey don't be sad and know that I'm always here with you and nothing in the world can hurt you my little star ⭐"],
     ["you can't sleep", "not sleeping is bad for my little baby's eyes. they're beautiful so please sleep baby It upsets me seeing them tired"],
-    ["you need a smile", "and don't ever ever forget one thing, that I'm taller than you hahaha 😝😝😝"],
+    ["you need a smile", "and again, don't ever ever forget one thing, that I'm taller than you hahaha 😝😝😝"],
     ["you need to remember how loved you are", "don't you ever think that my love for you could ever decrease. that's impossible honey I'll always love you more than ever"]
   ],
   // [title, artist, Spotify or YouTube link, why]
