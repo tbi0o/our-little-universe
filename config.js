@@ -2,7 +2,7 @@
 const CONFIG = {
   herName: "My little star",
   title: "A little world made just for you",
-  music: "audio/music.mp3",
+  music: "audio/loversrock.mp3",
   letter: "Baby, whenever you have a doubt about what you can and can't do.just know that you got it, you can do everything and I'll never NEVER leave my baby alone not for a single second and you'll always have me by your side supporting you and giving all the love you could possibly dream of. I love you roro ❣️ ",
   signature: "your daddy 💗🫦😂",
   // Examples: change any that aren't true of her. [card title, message]
@@ -34,10 +34,11 @@ const CONFIG = {
   ],
   // [title, artist, Spotify or YouTube link, why]
   songs: [
-    ["[SONG 1]", "[ARTIST]", "[SONG LINK]", "[WHY IT REMINDS ME OF YOU]"],
-    ["[SONG 2]", "[ARTIST]", "[SONG LINK]", "[WHY IT REMINDS ME OF YOU]"],
-    ["[SONG 3]", "[ARTIST]", "[SONG LINK]", "[WHY IT REMINDS ME OF YOU]"]
-  ],
+  ["blue", "yung kai", "https://open.spotify.com/track/3be9ACTxtcL6Zm4vJRUiPG", "A little piece of us."],
+  ["Still With You", "Jung Kook", "https://open.spotify.com/track/0eFMbKCRw8KByXyWBw8WO7", "Even when we're apart."],
+  ["Blue Hair", "TV Girl", "https://open.spotify.com/track/39sDitIeCMrVX2QyXHY46t", "A song that reminds me of you."],
+  ["golden hour", "JVKE", "https://open.spotify.com/track/5odlY52u43F5BjByhxg7wg", "You make ordinary moments golden."]
+],
   constellationSecret: "I'll tell you a secret:when the night comes and I'm outside I always look up at the moon because it reminds me of you so bright and so far but eventually I promise that you'll be so close to me, closer than anyone has ever been",
   hiddenSecret: "I secretly reread our chats when I wake up just to have energy to get up off the bed 😂,also I sometimes kiss a specific picture of you but I never say so 🫣",
   future: ["Walking together", "Holding hands", "Watching the stars", "Dancing together",
