@@ -11,7 +11,7 @@ const CONFIG = {
     ["Your kindness", "The gentle way you treat all people around you and always trying to be there for whoever needs you."],
     ["Your humour", "You're so so so funny and I love your catchphrases and little jokes especially the ones only we would understand."],
     ["A little habit", "your constant need to move forward no matter how much obstacles are in the way. I love that about you"],
-    ["Your affection", "You always tend to show people that you love how much you love them especially Me😋."],
+    ["Your affection", "You always tend to show people that you love how much you really love them especially Me😋."],
     ["Your curiosity", "How you light up when you talk about books and novels."],
     ["Your courage", "You kept going when there was so little time left and when your so tired but still you gathered your self and moved forward."],
     ["Your voice", "now that's a WHOLE other story. your voice is just so perfect like the way you talk is just so cute I wanna munch your cheeks and ughhh your so irresistible omg."],
