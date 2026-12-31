@@ -3,7 +3,7 @@ const CONFIG = {
   herName: "My little star",
   title: "A little world made just for you",
   music: "audio/music2.mp3",
-  letter: "today's the most special day of the year, the day you, my angel, blessed the whole gulf of aden with your existence. I made this little gift for you open whenever you want honey, that's not your worth at all, you're worth more than the whole universe, also don't forget that you are still and always gonna be my little baby 🍼🐥",
+  letter: "today's the most special day of the year, the day you, my angel, blessed the whole gulf of aden with your existence. I made this little gift for to you open whenever you want honey, that's not your worth at all, you're worth more than the whole universe, also don't forget that you are still and always gonna be my little baby 🍼🐥",
   signature: "your daddy 💗🫦😂",
   // Examples: change any that aren't true of her. [card title, message]
   reasons: [
