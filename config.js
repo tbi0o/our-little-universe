@@ -1,10 +1,10 @@
 // Edit only this file. Keep the quotes and commas. Use \n\n for a new paragraph.
 const CONFIG = {
-  herName: "[HER NAME]",
+  herName: "My little star",
   title: "A little world made just for you",
   music: "audio/music.mp3",
-  letter: "[YOUR PERSONAL MESSAGE]",
-  signature: "[YOUR NAME]",
+  letter: "Baby, whenever you have a doubt about what you can and can't do.just know that you got it, you can do everything and I'll never NEVER leave my baby alone not for a single second and you'll always have me by your side supporting you and giving all the love you could possibly dream of. I love you roro ❣️ ",
+  signature: "your daddy 💗🫦😂",
   // Examples: change any that aren't true of her. [card title, message]
   reasons: [
     ["Your mind", "I love how you think, especially when [EXAMPLE]."],
