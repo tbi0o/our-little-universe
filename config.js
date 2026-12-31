@@ -2,7 +2,7 @@
 const CONFIG = {
   herName: "My little star",
   title: "A little world made just for you",
-  music: "audio/loversrock.mp3",
+  music: "audio/music2.mp3",
   letter: "Baby, whenever you have a doubt about what you can and can't do.just know that you got it, you can do everything and I'll never NEVER leave my baby alone not for a single second and you'll always have me by your side supporting you and giving all the love you could possibly dream of. I love you roro ❣️ ",
   signature: "your daddy 💗🫦😂",
   // Examples: change any that aren't true of her. [card title, message]
